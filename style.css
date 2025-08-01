@@ -1,0 +1,98 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1, h3 {
+  color: #000;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.btn-sm {
+  font-size: 0.8rem;
+}
+
+/* Hide scrollbar */
+.scrolling-cards {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  scroll-behavior: smooth;
+  padding: 0 3rem; /* padding for arrow space */
+}
+
+.scrolling-cards::-webkit-scrollbar {
+  display: none;
+}
+
+/* Navigator wrapper */
+.slider-nav {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  padding: 0 1rem;
+  transform: translateY(-50%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Circle arrows */
+.scroll-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: black;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: auto;
+  transition: background 0.3s ease;
+}
+
+.scroll-btn:hover {
+  background-color: #333;
+}
+
+.footer-section {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.footer-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.footer-overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.4); /* Optional: semi-transparent overlay for readability */
+  border-radius: 8px;
+  max-width: 90%;
+}
+
+.footer-line-1 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.footer-line-2 {
+  font-size: 0.95rem;
+  font-weight: 400;
+}

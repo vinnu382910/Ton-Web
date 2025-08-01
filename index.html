@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TON - Trade on Numbers</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="container py-3 d-flex justify-content-between align-items-center">
+    <img src="assets/logo.png" alt="TON Logo" height="40" />
+    <nav>
+      <ul class="nav">
+        <li class="nav-item"><a href="#" class="nav-link">Training Room</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Platforms</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Subscriptions</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Tools & Data</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Franchise</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="container text-center text-md-start my-5">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h1 class="display-5 fw-bold">Powering Profits <br> with Precision Research</h1>
+          <p>Empowering traders with data-driven insights and high-accuracy analysis.</p>
+          <p class="text-muted">DISCOVER</p>
+          <p><a href="#">For plans ask an expert →</a></p>
+          <p><a href="#">For training connect to specialist →</a></p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="assets/Web Terminal Page Design1.png" alt="Terminal" class="img-fluid" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Training Cards Section -->
+    <section class="container my-5 position-relative">
+      <h3 class="text-center mb-4">Get started from starter to pro level with training.</h3>
+      <div class="slider-nav d-flex justify-content-between align-items-center">
+        <button class="scroll-btn" onclick="scrollCards(-300)">&#8249;</button>
+        <button class="scroll-btn" onclick="scrollCards(300)">&#8250;</button>
+      </div>
+      <div class="scrolling-cards px-1" id="cardContainer">
+        <div class="card" style="min-width: 220px;">
+          <img src="assets/Image 1.jpg" class="card-img-top" alt="Pro Level">
+          <div class="card-body text-center">
+            <h5 class="card-title">Pro Level Training</h5>
+            <p>Duration: 02 hr</p>
+            <a href="#" class="btn btn-dark btn-sm">Start Session</a>
+          </div>
+        </div>
+        <div class="card" style="min-width: 220px;">
+          <img src="assets/Image 2.jpg" class="card-img-top" alt="Trade on Numbers">
+          <div class="card-body text-center">
+            <h5 class="card-title">Trade on Numbers</h5>
+            <p>Duration: 02 hr</p>
+            <a href="#" class="btn btn-dark btn-sm">Start Session</a>
+          </div>
+        </div>
+        <div class="card" style="min-width: 220px;">
+          <img src="assets/Image 3.jpg" class="card-img-top" alt="Beginner">
+          <div class="card-body text-center">
+            <h5 class="card-title">Beginner Training</h5>
+            <p>Duration: 02 hr</p>
+            <a href="#" class="btn btn-dark btn-sm">Start Session</a>
+          </div>
+        </div>
+        <div class="card" style="min-width: 220px;">
+          <img src="assets/Image 4.jpg" class="card-img-top" alt="Lucky Winners">
+          <div class="card-body text-center">
+            <h5 class="card-title">3 Lucky Winners</h5>
+            <a href="#" class="btn btn-outline-dark btn-sm">Tap to enter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Insight -->
+    <section class="container text-md-start my-5">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="data-content">
+            <h3>Navigating Volatility with <br> Data-Driven Insights</h3>
+            <div class="data-actions">
+              <p class="mb-0">Empowering traders with data-driven insights and high-accuracy analysis. Turn uncertainty into confidence with our expert research and strategies.</p>
+              <a href="#" class="btn btn-dark">Get Started</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center mt-4 mt-lg-0">
+          <img src="assets/Add Poster.jpg" alt="Report" class="img-fluid" />
+          <p class="text-muted mt-2">Used by 2,400+ Traders</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section mt-5 position-relative text-white">
+      <img src="assets/footer.jpg" alt="Footer Art" class="img-fluid w-100 footer-image" />
+      <div class="footer-overlay-text">
+        <p class="footer-line-1">TIMING, RHYTHM, AND HARMONY TURN NOISE INTO A MASTERPIECE</p>
+        <p class="footer-line-2">S&P Global | Nasdaq | Nifty50 | SENSEX</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    function scrollCards(value) {
+      document.getElementById('cardContainer').scrollBy({
+        left: value,
+        behavior: 'smooth'
+      });
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
